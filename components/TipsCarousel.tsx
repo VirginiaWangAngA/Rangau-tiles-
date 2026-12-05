@@ -33,7 +33,7 @@ export default function TipsCarousel() {
   return (
     <div id="tips" className="relative w-full max-w-full mx-auto overflow-hidden px-4 sm:px-6 lg:px-8">
       <div className="flex items-center justify-between mb-2">
-      <h5 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-[black]">Tips and Tricks </h5>
+      <h2 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-[black]">Tips and Tricks</h2>
        
        
       </div>

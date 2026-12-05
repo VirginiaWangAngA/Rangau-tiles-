@@ -18,8 +18,8 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   metadataBase: new URL("https://rangautiles.com"),
   title: {
-    default: "Rangau Tiles and Sanitaryware | Tiles & Sanitaryware in Rongai, Nairobi",
-    template: "%s | Rangau Tiles and Sanitaryware",
+    default: "Tiles & Sanitaryware in Rongai, Nairobi | Rangau Tiles",
+    template: "%s | Rangau Tiles",
   },
   description: DESCRIPTION,
   keywords: [
@@ -71,7 +71,7 @@ export default function RootLayout({
         />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        {children}
+        <main>{children}</main>
       </body>
     </html>
   );

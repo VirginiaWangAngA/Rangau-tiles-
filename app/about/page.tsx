@@ -27,7 +27,7 @@ export default function About() {
       <Navbar />
 
       <section>
-        <div className="relative bg-[url('/about.png')] bg-cover bg-center h-[40vh] md:h-[50vh] lg:h-[70vh] flex items-center justify-center text-center">
+        <div className="relative bg-[url('/about-hero.webp')] bg-cover bg-center h-[40vh] md:h-[50vh] lg:h-[70vh] flex items-center justify-center text-center">
           <div className="absolute inset-0"></div>
           <div className="relative flex justify-center mt-9 pt-3">
             <motion.h1
