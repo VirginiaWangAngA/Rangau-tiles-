@@ -12,27 +12,33 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const DESCRIPTION =
+  "Ceramic and porcelain tiles, sanitaryware, adhesives and grout for homes and contractors. Showroom in Ongata Rongai, delivering across Nairobi and Kenya.";
+
 export const metadata: Metadata = {
-  title: "Rangau Tiles and Sanitaryware Limited | Premium Ceramic & Porcelain Tiles and Modern Sanitaryware in Nairobi, Rongai & Kenya",
-  description: "Rangau Tiles and Sanitaryware Limited supplies high-quality ceramic tiles, porcelain tiles, and modern sanitaryware. Serving residential and commercial needs in Nairobi, Rongai, and across Kenya.",
-  icons: {
-    icon: "/Rangau_1200x1200.ico",
+  metadataBase: new URL("https://rangautiles.com"),
+  title: {
+    default: "Rangau Tiles and Sanitaryware | Tiles & Sanitaryware in Rongai, Nairobi",
+    template: "%s | Rangau Tiles and Sanitaryware",
   },
+  description: DESCRIPTION,
+  keywords: [
+    "tiles in Kenya", "ceramic tiles", "porcelain tiles", "floor tiles", "wall tiles", "bathroom tiles",
+    "kitchen tiles", "sanitaryware", "tile adhesive", "grout", "Rongai tiles", "Nairobi tiles", "Rangau Tiles",
+  ],
+  alternates: { canonical: "/" },
+  icons: { icon: "/Rangau_1200x1200.ico" },
+  verification: { google: "_tFuWxvoQft8N9tJOfbjiVt-6FJPq1f1BHJGqqk311s" },
   openGraph: {
-    title: "Rangau Tiles and Sanitaryware Limited | Premium Ceramic & Porcelain Tiles and Modern Sanitaryware",
-    description: "Your go-to source for premium quality tiles and sanitaryware. Discover our wide range of ceramic tiles, porcelain tiles, and modern sanitaryware available in Nairobi, Rongai, and Kenya.",
-    url: "https://rangautiles.com",
+    title: "Rangau Tiles and Sanitaryware",
+    description: DESCRIPTION,
+    url: "/",
     siteName: "Rangau Tiles and Sanitaryware Limited",
+    locale: "en_KE",
     type: "website",
-    images: [
-      {
-        url: "https://rangautiles.com/Rangau_1200x1200.ico.png",
-        width: 1200,
-        height: 630,
-        alt: "Rangau Tiles and Sanitaryware Limited Logo",
-      },
-    ],
+    images: [{ url: "/Rangau-logo.png", alt: "Rangau Tiles and Sanitaryware logo" }],
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
@@ -43,23 +49,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <meta name="google-site-verification" content="_tFuWxvoQft8N9tJOfbjiVt-6FJPq1f1BHJGqqk311s" />
-        <meta name="robots" content="index, follow" />
-        <meta name="googlebot" content="index, follow" />
-
-        {/* Additional Meta Keywords for broader search context */}
-        <meta name="keywords" content="tiles, sanitaryware, ceramic tiles, porcelain tiles, modern sanitaryware, tile showroom, bathroom tiles, kitchen tiles,floor tiles, wall tiles, tiles in Kenya, cheap tiles, affordable tiles, premium tiles, Rangau Tiles, Nairobi tiles, Rongai tiles, Kenya sanitaryware, home improvement, cement, micasso adhesives, adhesives, grout, frencia sanitaryware, twyford tiles, best adhesives in Nairobi" />
-
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://rangautiles.com" />
-        <meta property="og:title" content="Rangau Tiles and Sanitaryware Limited" />
-        <meta property="og:description" content="Your go-to source for premium quality tiles and sanitaryware. Discover our wide range of ceramic tiles, porcelain tiles, and modern sanitaryware available in Nairobi, Rongai, and Kenya." />
-        <meta property="og:image" content="https://rangautiles.com/Rangau_1200x1200.ico" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Rangau Tiles and Sanitaryware Limited" />
-        <meta name="twitter:description" content="Discover premium ceramic tiles, porcelain tiles, and modern sanitaryware at Rangau Tiles. Serving Nairobi, Rongai, and Kenya for all your tile and sanitaryware needs." />
-        <meta name="twitter:image" content="https://rangautiles.com/Rangau_1200x1200.ico" />
-
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

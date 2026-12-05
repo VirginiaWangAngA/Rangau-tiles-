@@ -43,9 +43,9 @@ export default function Home() {
       <div id="about-us" className="container mx-auto px-8 mt-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <section>
-            <h5 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-black">
-              About Us
-            </h5>
+            <h1 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-black">
+              About Rangau Tiles and Sanitaryware
+            </h1>
             <p className="text-sm leading-relaxed text-justify">
               At Rangau Tiles, we specialize in the supply and delivery of
               high-quality tiles, cement, adhesives, grouts, sanitary wares,
@@ -78,12 +78,12 @@ export default function Home() {
 
       {/* Products Catalogue */}
       <div id="products-catalogue" className="container mx-auto px-8 mt-12">
-        <h5 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-black">
+        <h2 className="p-2 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-black">
           Products Catalogue
-        </h5>
+        </h2>
         <div className="px-8">
           <section>
-            <h1 className="text-lg font-semibold mb-2">Premium Wall Tiles</h1>
+            <h3 className="text-lg font-semibold mb-2">Premium Wall Tiles</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
               <div className="w-full flex justify-center">
                 <Image
@@ -134,7 +134,7 @@ export default function Home() {
           </section>
 
           <section>
-            <h1 className="text-lg font-semibold mb-2">Quality Floor Tiles</h1>
+            <h3 className="text-lg font-semibold mb-2">Quality Floor Tiles</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
               <div className="w-full flex justify-center">
                 <Image
@@ -185,7 +185,7 @@ export default function Home() {
           </section>
 
           <section>
-            <h1 className="text-lg font-semibold mb-2">Modern Sanitaryware</h1>
+            <h3 className="text-lg font-semibold mb-2">Modern Sanitaryware</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
               <div className="w-full flex justify-center">
                 <Image
@@ -235,9 +235,9 @@ export default function Home() {
           </section>
 
           {/* <section className="px-4 sm:px-8 md:px-12 lg:px-12">
-  <h1 className="text-lg font-semibold mb-2">
+  <h3 className="text-lg font-semibold mb-2">
     Durable Cement and Adhesives
-  </h1>
+  </h3>
 
   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-4">
     {[
@@ -270,9 +270,9 @@ export default function Home() {
 </section> */}
 
           <section >
-            <h1 className="text-lg font-semibold mb-2">
+            <h3 className="text-lg font-semibold mb-2">
               Durable Cement and Adhesives
-            </h1>
+            </h3>
 
              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
               {[
