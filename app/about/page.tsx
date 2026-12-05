@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import Head from "next/head";
 import { RxCheck } from "react-icons/rx";
 import {
   Breadcrumb,
@@ -24,31 +23,6 @@ import Tyle from "@/components/images/Tyle.jpeg";
 export default function About() {
   return (
     <>
-      <Head>
-        <title>
-          About Rangau Tiles and Sanitaryware Limited | Premium Tiles,
-          Sanitaryware in Nairobi, Rongai & Kenya
-        </title>
-        <meta
-          name="description"
-          content="Learn more about Rangau Tiles and Sanitaryware Limited, a leading supplier of premium building materials including tiles, cement, adhesives, grouts, and sanitaryware in Nairobi, Rongai, and across Kenya."
-        />
-        <meta
-          name="keywords"
-          content="Rangau Tiles, Sanitaryware, Tiles in Nairobi, Rongai tiles, Kenya tiles, premium tiles, quality sanitaryware, building materials, ceramic tiles, floor tiles, wall tiles"
-        />
-        <link rel="canonical" href="https://rangautiles.com/about" />
-        <meta
-          property="og:title"
-          content="About Rangau Tiles and Sanitaryware Limited"
-        />
-        <meta
-          property="og:description"
-          content="Learn more about Rangau Tiles and Sanitaryware Limited, a leading supplier of premium tiles and sanitaryware in Nairobi, Rongai, and Kenya."
-        />
-        <meta property="og:image" content="https://rangautiles.com/about.png" />
-        <meta property="og:url" content="https://rangautiles.com/about" />
-      </Head>
 
       <Navbar />
 
@@ -82,9 +56,9 @@ export default function About() {
         </div>
       </section>
 
-      <h1 className="p-4 text-2xl md:text-3xl drop-shadow-xl font-extrabold text-black">
+      <h2 className="p-4 text-2xl md:text-3xl drop-shadow-xl font-extrabold text-black">
         OUR STORY
-      </h1>
+      </h2>
 
       <section>
         <section className="flex flex-col md:flex-row text-justify justify-center gap-6 px-4">
@@ -111,9 +85,9 @@ export default function About() {
 
             <div className="mt-10 shadow-sm rounded-lg bg-[#F38B2F] sm:w-[30rem] md:w-[35rem] mx-auto">
               <div className="flex justify-center">
-                <h1 className="text-[#F38B2F] bg-white font-extrabold text-4xl tracking-wide mb-2 hover:underline decoration-solid underline-offset-4 p-4 rounded-br-lg rounded-bl-lg">
+                <h2 className="text-[#F38B2F] bg-white font-extrabold text-4xl tracking-wide mb-2 hover:underline decoration-solid underline-offset-4 p-4 rounded-br-lg rounded-bl-lg">
                   Why Choose Us?
-                </h1>
+                </h2>
               </div>
               <p className="mt-5 px-6 pb-5 text-white text-justify leading-relaxed">
                 {[
@@ -195,9 +169,9 @@ export default function About() {
 
         <section className="mt-20 p-5 rounded-xl lg:h-[25rem] h-[30rem] bg-[#F38B2F] bg-opacity-5 relative w-full md:w-full px-2 md:px-8 py-2 ">
           <div className="max-w-7xl mx-auto">
-            <h1 className="p-4 text-2xl md:text-3xl drop-shadow-xl font-extrabold text-black text-center">
+            <h2 className="p-4 text-2xl md:text-3xl drop-shadow-xl font-extrabold text-black text-center">
               OUR VALUES
-            </h1>
+            </h2>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-12 mx-5">
               <div className="bg-white p-6 rounded-xl shadow-md h-auto md:h-40">
                 <h2 className="text-xl text-[#F38B2F] font-semibold text-center mb-4">

@@ -1,5 +1,4 @@
 "use client";
-import Head from "next/head";
 import { useState } from "react";
 
 type ProductCategory = "sanitaryware" | "tiles";
@@ -43,31 +42,6 @@ const Products = () => {
 
   return (
     <>
-      <Head>
-        <title>
-          Products - Rangau Tiles and Sanitaryware Limited | Premium Tiles &
-          Sanitaryware in Nairobi, Rongai & Kenya
-        </title>
-        <meta
-          name="description"
-          content="Discover our extensive range of premium sanitaryware and tiles. Explore quality wall tiles, floor tiles, and sanitary products at Rangau Tiles and Sanitaryware Limited, serving Nairobi, Rongai, and Kenya."
-        />
-        <meta
-          name="keywords"
-          content="Rangau Tiles, Sanitaryware, Tiles, Premium Tiles, Wall Tiles, Floor Tiles, Ceramic Tiles, Porcelain Tiles, Nairobi, Rongai, Kenya, building materials,25x40, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240, 30x30, 30x60, 60x60, 80x80, 60x120, 80x120, 120x120, 120x240"
-        />
-        <link rel="canonical" href="https://rangautiles.com/sanitaryware" />
-        <meta
-          property="og:title"
-          content="Products - Rangau Tiles and Sanitaryware Limited"
-        />
-        <meta
-          property="og:description"
-          content="Explore premium tiles and sanitaryware at Rangau Tiles and Sanitaryware Limited – your trusted source for quality building materials in Nairobi, Rongai, and Kenya."
-        />
-        <meta property="og:url" content="https://rangautiles.com/sanitaryware" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Head>
 
       <Navbar />
 
@@ -115,9 +89,9 @@ const Products = () => {
                   <MenuIcon className="h-6 w-6" />
                 </Button>
               )}
-              <h1 className="mx-4 text-3xl drop-shadow-xl font-extrabold text-black">
+              <h2 className="mx-4 text-3xl drop-shadow-xl font-extrabold text-black">
                 PRODUCTS
-              </h1>
+              </h2>
             </div>
 
             {/* Filters Sidebar */}

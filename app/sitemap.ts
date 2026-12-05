@@ -1,14 +1,13 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
+
+const SITE = "https://rangautiles.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date();
   return [
-    { url: "https://rangautiles.com/", lastModified: new Date() },
-    { url: "https://rangautiles.com/about", lastModified: new Date() },
-    { url: "https://rangautiles.com/sanitaryware", lastModified: new Date() },
-    { url: "https://rangautiles.com/", lastModified: new Date() },
+    { url: `${SITE}/`, lastModified, changeFrequency: "weekly", priority: 1 },
+    { url: `${SITE}/sanitaryware`, lastModified, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE}/about`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE}/contactus`, lastModified, changeFrequency: "yearly", priority: 0.6 },
   ];
 }
-
-
-
-

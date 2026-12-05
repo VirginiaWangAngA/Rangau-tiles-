@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import Head from "next/head";
 import { useState } from "react";
 import { MapPin, Phone, Mail, AtSign } from "lucide-react";
 import { useForm } from "react-hook-form";
@@ -123,31 +122,6 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <Head>
-        <title>
-          Contact Rangau Tiles and Sanitaryware Limited | Get in Touch for
-          Premium Tiles & Sanitaryware in Nairobi, Rongai & Kenya
-        </title>
-        <meta
-          name="description"
-          content="Reach out to Rangau Tiles and Sanitaryware Limited for premium building materials including tiles, sanitaryware, cement, and adhesives in Nairobi, Rongai, and across Kenya. Contact us via phone, email or visit our showroom."
-        />
-        <meta
-          name="keywords"
-          content="Contact Rangau Tiles, premium tiles, sanitaryware contact, Nairobi tiles, Rongai tiles, Kenya building materials, tiles inquiry, sanitaryware inquiry, Rangau Tiles contact"
-        />
-        <link rel="canonical" href="https://rangautiles.com/contactus" />
-        <meta
-          property="og:title"
-          content="Contact Rangau Tiles and Sanitaryware Limited"
-        />
-        <meta
-          property="og:description"
-          content="Reach out to us at Rangau Tiles and Sanitaryware Limited for premium tiles and sanitaryware in Nairobi, Rongai, and Kenya. We are here to assist with your building material needs."
-        />
-        <meta property="og:url" content="https://rangautiles.com/contactus" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Head>
 
       <Navbar />
 
@@ -190,9 +164,9 @@ const Contact = () => {
       </div>
 
       {/* Contact Header */}
-      <h1 className="p-4 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-[black]">
+      <h2 className="p-4 ml-0.5 text-3xl drop-shadow-xl font-extrabold text-[black]">
         Let&apos;s Get In Touch!
-      </h1>
+      </h2>
 
       {/* Contact Content */}
       <div className="max-w-8xl mx-auto w-full py-12 px-3">
