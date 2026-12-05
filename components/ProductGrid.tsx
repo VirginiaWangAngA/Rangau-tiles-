@@ -3608,9 +3608,9 @@ export const ProductGrid = ({
               <Image
                 src={product.image}
                 alt={product.name}
-                layout="fill"
-                objectFit="contain"
-                className="rounded-sm"
+                fill
+                sizes="250px"
+                className="rounded-sm object-contain"
               />
             </div>
 
