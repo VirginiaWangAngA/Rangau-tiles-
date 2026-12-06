@@ -14,6 +14,7 @@ const Navbar = () => {
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
     { name: 'Products', path: '/sanitaryware' },
+    { name: 'Guides', path: '/guides' },
     { name: 'Call Us', path: '/contactus' },
   ];
 
