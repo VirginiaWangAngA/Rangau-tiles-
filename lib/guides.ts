@@ -72,7 +72,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "ceramic-vs-porcelain-tiles-living-room-renovation-kenya",
     question: "Ceramic or Porcelain Tiles for a Living Room Renovation in Kenya: How They Compare",
-    title: "Ceramic vs Porcelain Tiles for a Living Room in Kenya",
+    title: "Ceramic vs Porcelain Tiles for Living Rooms",
     description:
       "How ceramic and porcelain tiles compare for a Kenyan living room: durability, water absorption, look, laying and why porcelain usually costs more.",
     answer:
@@ -106,7 +106,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "durable-cement-and-tile-adhesives-for-high-traffic-areas",
     question: "Durable Cement and Tile Adhesives for High-Traffic Areas in a Kenyan Home",
-    title: "Durable Cement and Adhesives for High-Traffic Areas",
+    title: "Cement and Adhesives for High-Traffic Areas",
     description:
       "Which cement and tile adhesive to use for kitchens, corridors, verandas and stairs in a Kenyan home, and why a proper tile adhesive beats sand and cement.",
     answer:
@@ -147,7 +147,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "eco-friendly-ceramic-tiles-residential-project-nairobi",
     question: "Eco-Friendly Ceramic Tiles Suitable for a Residential Project in Nairobi",
-    title: "Eco-Friendly Ceramic Tiles for a Residential Project",
+    title: "Eco-Friendly Ceramic Tiles for Homes",
     description:
       "What makes a tile choice more environmentally friendly for a Nairobi home: durable tiles, light colours, lower-carbon cement, and buying the right quantity.",
     answer:
@@ -214,7 +214,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "modern-sanitaryware-designs-for-new-homes-rongai",
     question: "Modern Sanitaryware Designs Popular for New Homes in Rongai",
-    title: "Modern Sanitaryware Designs for New Homes in Rongai",
+    title: "Modern Sanitaryware for New Homes in Rongai",
     description:
       "Modern toilets, basins, cabinets, mirrors, showers and taps for a new home in Rongai: what is popular, and what to think about when you choose.",
     answer:
